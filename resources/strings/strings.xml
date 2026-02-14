@@ -1,0 +1,34 @@
+<resources>
+    <strings>
+        <string id="AppName">Breadcrumb Navigator</string>
+        
+        <!-- Button labels -->
+        <string id="Start">Start</string>
+        <string id="Pause">Pause</string>
+        <string id="Resume">Resume</string>
+        <string id="Menu">Menu</string>
+        
+        <!-- HUD labels -->
+        <string id="Distance">Distance</string>
+        <string id="ToStart">to start</string>
+        <string id="Coordinates">Coordinates</string>
+        <string id="GPS">GPS</string>
+        <string id="Battery">Battery</string>
+        
+        <!-- Status messages -->
+        <string id="WaitingGPS">Waiting for GPS...</string>
+        <string id="GPSReady">GPS Ready</string>
+        <string id="Tracking">Tracking</string>
+        <string id="Paused">Paused</string>
+        <string id="NoSignal">No Signal</string>
+        
+        <!-- Waypoint -->
+        <string id="Waypoint">Waypoint</string>
+        <string id="WaypointAdded">Waypoint added</string>
+        
+        <!-- Menu items -->
+        <string id="ResetZoom">Reset Zoom</string>
+        <string id="ClearTrack">Clear Track</string>
+        <string id="Settings">Settings</string>
+    </strings>
+</resources>

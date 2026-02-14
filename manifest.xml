@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application entry="BreadcrumbNavigatorApp" id="fb3c8a9e-7d2f-4a1b-9f3e-8c7d6e5a4b3c" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.0.0" name="@Strings.AppName" type="watch-app" version="1.0.0">
+        
+        <iq:products>
+            <iq:product id="venusq2"/>
+        </iq:products>
+        
+        <iq:permissions>
+            <iq:uses-permission id="Positioning"/>
+            <iq:uses-permission id="Sensor"/>
+        </iq:permissions>
+        
+        <iq:languages>
+            <iq:language>eng</iq:language>
+            <iq:language>ukr</iq:language>
+        </iq:languages>
+        
+    </iq:application>
+</iq:manifest>

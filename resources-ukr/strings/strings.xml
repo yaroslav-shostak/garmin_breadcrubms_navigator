@@ -1,0 +1,34 @@
+<resources>
+    <strings>
+        <string id="AppName">Слід Крихт</string>
+        
+        <!-- Button labels -->
+        <string id="Start">Старт</string>
+        <string id="Pause">Пауза</string>
+        <string id="Resume">Продовжити</string>
+        <string id="Menu">Меню</string>
+        
+        <!-- HUD labels -->
+        <string id="Distance">Відстань</string>
+        <string id="ToStart">до старту</string>
+        <string id="Coordinates">Координати</string>
+        <string id="GPS">GPS</string>
+        <string id="Battery">Батарея</string>
+        
+        <!-- Status messages -->
+        <string id="WaitingGPS">Очікування GPS...</string>
+        <string id="GPSReady">GPS готовий</string>
+        <string id="Tracking">Запис</string>
+        <string id="Paused">Пауза</string>
+        <string id="NoSignal">Немає сигналу</string>
+        
+        <!-- Waypoint -->
+        <string id="Waypoint">Мітка</string>
+        <string id="WaypointAdded">Мітку додано</string>
+        
+        <!-- Menu items -->
+        <string id="ResetZoom">Скинути зум</string>
+        <string id="ClearTrack">Очистити трек</string>
+        <string id="Settings">Налаштування</string>
+    </strings>
+</resources>

@@ -1,0 +1,13 @@
+project.manifest = manifest.xml
+
+# Source files
+base.sourcePath = source
+
+# Resources
+base.resourcePath = resources
+
+# Language-specific resources
+lang.ukr = resources-ukr
+
+# Target device
+venusq2.resourcePath = $(venusq2.resourcePath);resources-venusq2
