@@ -32,7 +32,7 @@ class BreadcrumbNavigatorDelegate extends Ui.BehaviorDelegate {
 
     // Handle screen taps
     function onTap(clickEvent) {
-        var coords = clickEvent.getCoordinates();
+        // var coords = clickEvent.getCoordinates();
         var now = System.getTimer();
         
         // Detect double tap (within 500ms)

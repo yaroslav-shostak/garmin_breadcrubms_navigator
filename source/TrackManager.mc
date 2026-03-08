@@ -43,7 +43,10 @@ class TrackManager {
             shouldAdd = true;
         } else {
             // Check heading change
-            var headingDiff = Math.abs(heading - _lastHeading);
+            // var headingDiff = Toybox.Math.abs(heading - _lastHeading);
+            var diff = heading - _lastHeading;
+            var headingDiff = (diff < 0) ? -diff : diff;
+            
             if (headingDiff > 10 || headingDiff < -10) {
                 shouldAdd = true;
             }

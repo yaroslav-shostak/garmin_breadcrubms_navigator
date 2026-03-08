@@ -1,3 +1,4 @@
 <layout id="MainLayout">
-    <drawable id="Background" color="Gfx.COLOR_BLACK"/>
+    <!-- <drawable id="Background" color="Gfx.COLOR_BLACK"/> -->
+    <drawable id="Background" />
 </layout>

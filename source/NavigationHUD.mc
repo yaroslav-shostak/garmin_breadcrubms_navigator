@@ -174,7 +174,7 @@ class NavigationHUD {
         var bearing = Math.toDegrees(Math.atan2(y, x));
         
         // Normalize to 0-360
-        bearing = (bearing + 360) % 360;
+        bearing = ((bearing + 360).toNumber()) % 360;
         
         return bearing;
     }
